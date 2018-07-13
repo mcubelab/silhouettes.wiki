@@ -1,6 +1,8 @@
 # Image normalization:
-1. We substract a fixed average of each channel (centralize)
-(this average was computed by a sample image a long time ago, we should update it with the new lighting)
+1. We subtract a fixed average of each channel (centralize)
+
+**Note:** This average was computed by a sample image a long time ago, we should update it with the new lighting
+
 2. We divide by 255
 
 # Label normalization
