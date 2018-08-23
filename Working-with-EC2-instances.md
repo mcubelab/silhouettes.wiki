@@ -12,9 +12,9 @@ https://console.aws.amazon.com/ec2/v2/home?region=us-east-1#Instances
 **IMPORTANT:** Remember to (`Actions -> Instance State -> Stop`) when you are done!!!
 
 3. Open terminal and enter:
-> ssh -i ssh_keys/shapes_aws_key2.pem ubuntu@<Public DNS>
+> ssh -i ssh_keys/shapes_aws_key2.pem ubuntu@`<Public DNS>`
 
-Where <Public DNS> is in the Description if the server
+Where `<Public DNS>` is in the Description tab of the server
 
 4. In server terminal: Activate keras:
 > source activate tensorflow_p27
@@ -23,7 +23,7 @@ Where <Public DNS> is in the Description if the server
 
 ### [Terminal 2] (open jupyter to edit files)
 6. Open new terminal and:
-> ssh -i ssh_keys/shapes_aws_key2.pem -L 8000:localhost:9500 ubuntu@<Public DNS>
+> ssh -i ssh_keys/shapes_aws_key2.pem -L 8000:localhost:9500 ubuntu@`<Public DNS>`
 
 7. Start jupyter:
 > cd silhouettes
